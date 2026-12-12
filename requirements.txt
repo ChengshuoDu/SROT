@@ -1,0 +1,2 @@
+torch>=2.0
+# Tested with torch 2.3.0 (Python 3.10, Llama-3-8B) and torch 2.8.0 (Python 3.9, Qwen2.5-7B).
